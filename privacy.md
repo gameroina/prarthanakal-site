@@ -1,13 +1,14 @@
 # Prarthanakal — Privacy Policy
 
-_Last updated: 22 September 2026_
+_Last updated: 17 December 2026_
 
 Prarthanakal (പ്രാർത്ഥനകൾ) is a Malayalam Catholic prayer app published by its developer
 ("we", "us"). This policy explains what the app does with your information. The short
 version: **everything you enter stays on your phone. We run no servers or accounts and show
 no advertising. The only things that leave your phone are anonymous usage statistics and
 crash reports — which you can switch off, and which never include your name, your lists, your
-remembrance days or your photos — and a version check against the app store.**
+remembrance days or your photos — a version check against the app store, and look-ups of
+today's Holy Mass and new devotional songs on YouTube.**
 
 ## What the app stores, and where
 
@@ -21,15 +22,23 @@ deleted when you uninstall the app:
 - **Remembrance days** — names, relations and dates you add for loved ones, and any photo
   you choose for them. Photos are copied into the app's private folder and are never
   uploaded anywhere.
+- **Your home altar** — which picture hangs in it, when you last lit its candles, and the
+  photo, if you choose your own. It is picked with the system photo picker (the app gets only
+  that one photo, no access to the rest of your gallery), copied into the app's private
+  folder and never uploaded anywhere.
 - **Your support history** — whether you are a Supporter and how many candles you have lit,
   so the app can thank you and stop asking. This is a simple local flag; the actual
   purchase records are held by Google Play or the App Store, not by us.
 - **Nudge history** — when the app last asked for support, so it does not ask again too
   soon.
+- **Your Holy Mass channel** — which YouTube channel(s) you chose for today's Mass, and the
+  title and picture of today's video, kept until the next day.
+- **Devotional songs** — the list of new songs (titles, pictures and lengths), kept until the
+  next day.
 
-The app connects to the internet for exactly three things, each described below: the
-anonymous usage statistics, the update check, and purchases handled by Google Play or the App
-Store. Links you open from the app open in your browser, under your browser's rules.
+The app connects to the internet for exactly four things, each described below: the
+anonymous usage statistics, the update check, today's Holy Mass and devotional songs from YouTube, and purchases
+handled by Google Play or the App Store. Links you open from the app open in your browser, under your browser's rules.
 
 ## Anonymous usage statistics and crash reports
 
@@ -37,21 +46,22 @@ To learn which prayers and features are actually used — and so decide what to 
 or record next — the app can send anonymous usage statistics to **Google Firebase**
 (Google Analytics for Firebase and Firebase Crashlytics), acting as our processor.
 
-**You choose.** The last page of the welcome screens has a checkbox, *Help improve the app
-with anonymous usage statistics*, next to a link that shows exactly what is shared; you can
+**You choose.** The first time you use the app it asks you to *Help improve the app with
+anonymous usage statistics*, next to a link that shows exactly what is shared; you can
 change your answer at any time in Settings → Privacy → *Share anonymous usage statistics*. Turning it off stops all
 collection immediately, discards what the app was about to send, resets the app-instance
 identifier, and changes nothing else about the app.
 
 - **Where the law requires opt-in consent**, the box starts unticked and nothing is collected
-  until you tick it; skipping the page means no. This applies in the European Union
+  until you say yes; skipping the question means no. This applies in the European Union
   and EEA, the United Kingdom, Switzerland, Canada, the United Arab Emirates, Qatar, Bahrain,
   Oman, Brazil, South Korea, China, Turkey, South Africa, Thailand, Malaysia, Indonesia, the
   Philippines, Vietnam, Russia, Israel, Argentina, Egypt, Nigeria and Kenya. The app decides
   this from your phone's region and time-zone settings, and if either points to one of these
   places the opt-in rule is used.
 - **Elsewhere** (including India, the United States, Australia, New Zealand, Singapore and
-  Saudi Arabia) the box starts ticked; one tap clears it, on that page or later in Settings.
+  Saudi Arabia) statistics start on and the app tells you so; one tap turns them off, right
+  there or later in Settings.
 
 **What is sent when the switch is on**
 
@@ -104,6 +114,41 @@ identifier and your device's country and language; like any web request it revea
 address to Google or Apple. Nothing is stored by us. If a newer version exists the app shows
 you a note with the release notes; you can put it off for three days. Occasionally a version
 may be marked as required, in which case the note stays until you update.
+
+## Today's Holy Mass and devotional songs (YouTube)
+
+Home can show today's Holy Mass from the YouTube channel you choose (for example Goodness TV
+or Shalom TV). To find it, the app uses the **YouTube API Services**: once or a few times a
+day it asks YouTube for that channel's latest public videos. The request carries only the
+channel's identifier and the app's API key; it contains nothing about you, but like any web
+request it reveals your IP address to Google. We receive nothing and store nothing on any
+server; the result is kept on your phone until the next day.
+
+**Devotional songs** works the same way. At most about once a day, when Home shows its
+Devotional songs section or you open the Songs page, the app asks YouTube for the latest
+public videos of three Catholic channels (ZionClassics, NiRaV Creations and Chris Audios), and
+their length and whether they may be played in other apps. Again the request carries only the
+channels' and videos' identifiers and the app's API key.
+
+When you tap **Watch** or a song, the video plays inside the app in YouTube's own embedded player
+(in YouTube's privacy-enhanced mode, from youtube-nocookie.com), or in the YouTube app or on
+youtube.com if you choose **Open in YouTube** (or if the channel allows its video to play only
+on YouTube). The player is run by YouTube, not us: YouTube
+decides what it collects while you watch (for example what you watch, and the ads it
+shows), and it may store cookies or similar data in the app's web view, under your YouTube
+and Google settings. We do not see or receive any of it.
+
+By using this feature you agree to be bound by the
+[YouTube Terms of Service](https://www.youtube.com/t/terms). Google's handling of data is
+described in the [Google Privacy Policy](https://policies.google.com/privacy). You can stop
+the look-up at any time: choose **Don't show** under Mass channel on Home, or in Settings →
+Holy Mass on Home, and turn off Settings → Devotional songs on Home; the app then makes no
+YouTube requests unless you open the Songs page yourself. You can review or remove
+what Google holds about you at
+[Google's security settings](https://myaccount.google.com/permissions).
+
+The Holy Mass and the songs are free for everyone; they are never part of the Supporter
+subscription.
 
 ## In-app purchases
 
@@ -166,6 +211,7 @@ account, so most deletion happens instantly, on the device, without contacting a
 | Prayer journal, lists, favourites, remembrance days and photos, preferences, reminder times | Instantly, by step 1 or 3 above | Kept only on your device, indefinitely, until you delete it or uninstall |
 | Anonymous usage statistics (app interactions, settings, device/app-instance identifier) | Stops immediately at step 2; already-sent data ages out on its own | 14 months, then automatically deleted by Firebase |
 | Crash reports (stack trace, app version, device model and OS version) | Stops immediately at step 2 | 90 days, then automatically deleted by Firebase |
+| Today's Holy Mass and devotional songs (titles, pictures, lengths) | Instantly, by turning them off in Settings or step 3 above | Kept only on your device until the next day, then replaced |
 | Purchase records (Supporter subscription, candles) | Held by Google Play / the App Store, not by us — manage or cancel from their Subscriptions page | Governed by Google's / Apple's own retention policy |
 
 Nothing we hold ever includes your name, remembrance names or dates, prayer-list names, the
