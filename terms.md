@@ -1,6 +1,6 @@
 # Prarthanakal — Terms of Use
 
-_Last updated: 17 December 2026_
+_Last updated: 25 December 2026_
 
 By using Prarthanakal (പ്രാർത്ഥനകൾ) you agree to these terms.
 
@@ -41,9 +41,9 @@ The app may tell you when a newer version is available. Now and then an old vers
 to be updated before it can continue to be used, for example after a change in the stores'
 billing or security requirements.
 
-## Today's Holy Mass and devotional songs (YouTube)
+## Today's Holy Mass (YouTube)
 
-The Holy Mass and the devotional songs come from public YouTube channels that are not ours; their
+The Holy Mass videos come from public YouTube channels that are not ours; the
 videos belong to those channels and play in YouTube's own player. The app uses the YouTube API Services to
 find them. **By using this feature you agree to be bound by the
 [YouTube Terms of Service](https://www.youtube.com/t/terms).** Google's handling of data is
